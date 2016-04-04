@@ -30,14 +30,14 @@ Functions | Summary
 [boss:SpellName (spellId)](#bossspellname-spellid) | Get a localized spell name from a spell id.
 [boss:Me (guid)](#bossme-guid) | Check if a GUID is you.
 [boss:UnitName (unit)](#bossunitname-unit) | Get the full name of a unit.
-[boss:Range (player[, otherPlayer="player"])](#bossrange-player-otherplayer"player") | Get the distance between two group members.
+[boss:Range (player[, otherPlayer="player"])](#bossrange-player-otherplayerplayer) | Get the distance between two group members.
 [boss:Solo ()](#bosssolo-) | Check if you are alone in an instance.
 [boss:IterateGroup ()](#bossiterategroup-) | Iterate over your group.
 [boss:Melee ()](#bossmelee-) | Check if your assigned role is TANK or MELEE.
 [boss:Ranged ()](#bossranged-) | Check if your assigned role is HEALER or RANGED.
-[boss:Tank ([unit="player"])](#bosstank-unit"player") | Check if a unit is a MAINTANK or has an assigned role of TANK.
-[boss:Healer ([unit="player"])](#bosshealer-unit"player") | Check if a unit has an assigned role of HEALER.
-[boss:Damager ([unit="player"])](#bossdamager-unit"player") | Check if a unit has an assigned role of DAMAGER.
+[boss:Tank ([unit="player"])](#bosstank-unitplayer) | Check if a unit is a MAINTANK or has an assigned role of TANK.
+[boss:Healer ([unit="player"])](#bosshealer-unitplayer) | Check if a unit has an assigned role of HEALER.
+[boss:Damager ([unit="player"])](#bossdamager-unitplayer) | Check if a unit has an assigned role of DAMAGER.
 [boss:Dispeller (dispelType[, isOffensive[, key]])](#bossdispeller-dispeltype-isoffensive-key) | Check if you can dispel.
 [boss:Interrupter ([guid])](#bossinterrupter-guid) | Check if you can interrupt.
 [boss:CheckOption (key, flag)](#bosscheckoption-key-flag) | Check if an option has a flag set.
@@ -836,4 +836,4 @@ Start a &quot;berserk&quot; bar and optionally show an engage message.
 ---
 
 
-Last Updated 2016-04-04 02:33:20
+Last Updated 2016-04-04 02:34:21
