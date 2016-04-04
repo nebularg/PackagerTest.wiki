@@ -1,13 +1,3 @@
-
-# Boss Prototype
-
-
-
-
-
-### Functions
-
----
 ### boss:GetLocale ()
 
 Get the current localization strings.
@@ -715,7 +705,3 @@ Start a &quot;berserk&quot; bar and optionally show an engage message.
 (_optional_)
  - `customFinalMessage` :  set a custom message to display when the berserk timer finishes
 (_optional_)
-
-
-
-Last Updated 2016-04-04 01:57:12
