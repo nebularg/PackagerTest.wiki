@@ -1,3 +1,71 @@
+Function     | Summary
+------------ | -------------
+[boss:GetLocale ()](#bossgetlocale-) | Get the current localization strings.
+[boss:RegisterEnableMob (...)](#bossregisterenablemob-) | Register the module to enable on mob id.
+[boss:RegisterEnableYell (...)](#bossregisterenableyell-) | Register the module to enable on mob yell.
+[boss:Emote (func, ...)](#bossemote-func-) | Register a callback for CHAT\_MSG\_RAID\_BOSS\_EMOTE that matches text.
+[boss:Yell (func, ...)](#bossyell-func-) | Register a callback for CHAT\_MSG\_MONSTER\_YELL that matches text.
+[boss:Log (event, func, ...)](#bosslog-event-func-) | Register a callback for a COMBAT\_LOG\_EVENT.
+[boss:RemoveLog (event, ...)](#bossremovelog-event-) | Remove a callback for a COMBAT\_LOG\_EVENT.
+[boss:Death (func, ...)](#bossdeath-func-) | Register a callback for the UNIT\_DIED event.
+[boss:RegisterUnitEvent (event, func, ...)](#bossregisterunitevent-event-func-) | Register a callback for a UNIT\_\* event for the specified units.
+[boss:UnregisterUnitEvent (event, ...)](#bossunregisterunitevent-event-) | Unregister a callback for unit bound events.
+[boss:StartWipeCheck ()](#bossstartwipecheck-) | Start checking for a wipe.
+[boss:StopWipeCheck ()](#bossstopwipecheck-) | Stop checking for a wipe.
+[boss:CheckForEncounterEngage (noEngage)](#bosscheckforencounterengage-noengage) | Update module engage status from querying boss units.
+[boss:CheckBossStatus ()](#bosscheckbossstatus-) | Query boss units to update engage status.
+[boss:GetUnitIdByGUID (id)](#bossgetunitidbyguid-id) | Check targets for a mob.
+[boss:GetUnitTarget (func, tankCheckExpiry, guid)](#bossgetunittarget-func-tankcheckexpiry-guid) | Register a callback to get the first non-tank target of a mob.
+[boss:CheckForEngage ()](#bosscheckforengage-) | Start a repeating timer checking if your group is in combat with a boss.
+[boss:CheckForWipe ()](#bosscheckforwipe-) | Start a repeating timer checking if your group has left combat with a boss.
+[boss:GetBossTarget (func, tankCheckExpiry, guid)](#bossgetbosstarget-func-tankcheckexpiry-guid) | Register a callback to get the first non-tank target of a boss.
+[boss:Difficulty ()](#bossdifficulty-) | Get the current instance difficulty.
+[boss:LFR ()](#bosslfr-) | Check if in a Looking for Raid instance.
+[boss:Normal ()](#bossnormal-) | Check if in a Normal difficulty instance.
+[boss:Easy ()](#bosseasy-) | Check if in a Looking for Raid or Normal difficulty instance.
+[boss:Heroic ()](#bossheroic-) | Check if in a Heroic difficulty instance.
+[boss:Mythic ()](#bossmythic-) | Check if in a Mythic difficulty instance.
+[boss:MobId (guid)](#bossmobid-guid) | Get the mob id from a GUID.
+[boss:SpellName (spellId)](#bossspellname-spellid) | Get a localized spell name from a spell id.
+[boss:Me (guid)](#bossme-guid) | Check if a GUID is you.
+[boss:UnitName (unit)](#bossunitname-unit) | Get the full name of a unit.
+[boss:Range (player[, otherPlayer="player"])](#bossrange-player[-otherplayer="player"]) | Get the distance between two group members.
+[boss:Solo ()](#bosssolo-) | Check if you are alone in an instance.
+[boss:IterateGroup ()](#bossiterategroup-) | Iterate over your group.
+[boss:Melee ()](#bossmelee-) | Check if your assigned role is TANK or MELEE.
+[boss:Ranged ()](#bossranged-) | Check if your assigned role is HEALER or RANGED.
+[boss:Tank ([unit="player"])](#bosstank-[unit="player"]) | Check if a unit is a MAINTANK or has an assigned role of TANK.
+[boss:Healer ([unit="player"])](#bosshealer-[unit="player"]) | Check if a unit has an assigned role of HEALER.
+[boss:Damager ([unit="player"])](#bossdamager-[unit="player"]) | Check if a unit has an assigned role of DAMAGER.
+[boss:Dispeller (dispelType[, isOffensive[, key]])](#bossdispeller-dispeltype[-isoffensive[-key]]) | Check if you can dispel.
+[boss:Interrupter ([guid])](#bossinterrupter-[guid]) | Check if you can interrupt.
+[boss:CheckOption (key, flag)](#bosscheckoption-key-flag) | Check if an option has a flag set.
+[boss:CloseAltPower ([key])](#bossclosealtpower-[key]) | Close the &quot;Alternate Power&quot; display.
+[boss:CloseProximity ([key])](#bosscloseproximity-[key]) | Close the proximity display.
+[boss:DelayedMessage (key, delay, color[, text[, icon[, sound]]])](#bossdelayedmessage-key-delay-color[-text[-icon[-sound]]]) | Schedule a delayed message.
+[boss:Message (key, color[, sound[, text[, icon]]])](#bossmessage-key-color[-sound[-text[-icon]]]) | Display a colored message.
+[boss:RangeMessage (key[, color[, sound[, text[, icon]]]])](#bossrangemessage-key[-color[-sound[-text[-icon]]]]) | Display a range warning message.
+[boss:NewTargetList ()](#bossnewtargetlist-) | Get a table that colors player names based on class.
+[boss:ColorName (player)](#bosscolorname-player) | Color a player name based on class.
+[boss:StackMessage (key, player, stack, color[, sound[, text[, icon]]])](#bossstackmessage-key-player-stack-color[-sound[-text[-icon]]]) | Display a buff/debuff stack warning message.
+[boss:TargetMessage (key, player, color[, sound[, text[, icon[, alwaysPlaySound]]]])](#bosstargetmessage-key-player-color[-sound[-text[-icon[-alwaysplaysound]]]]) | Display a target message.
+[boss:CDBar (key, length[, text[, icon]])](#bosscdbar-key-length[-text[-icon]]) | Display a cooldown bar.
+[boss:TargetBar (key, length, player[, text[, icon]])](#bosstargetbar-key-length-player[-text[-icon]]) | Display a target bar.
+[boss:StopBar (text[, player])](#bossstopbar-text[-player]) | Stop a bar.
+[boss:PauseBar (key[, text])](#bosspausebar-key[-text]) | Pause a bar.
+[boss:ResumeBar (key[, text])](#bossresumebar-key[-text]) | Resume a paused bar.
+[boss:BarTimeLeft (text)](#bossbartimeleft-text) | Get the time left for a running bar.
+[boss:SecondaryIcon (key[, player])](#bosssecondaryicon-key[-player]) | Set the secondary (cross by default) raid target icon.
+[boss:Say (key, msg[, directPrint])](#bosssay-key-msg[-directprint]) | Send a message in SAY.
+[boss:PlaySound (key, sound)](#bossplaysound-key-sound) | Play a sound.
+[boss:Sync (...)](#bosssync-) | Send an addon sync to other players.
+[boss:AddSyncListener (sync[, throttle=5])](#bossaddsynclistener-sync[-throttle=5]) | Register for a sync message
+[boss:Berserk (seconds[, noEngageMessage[, customBoss[, customBerserk[, customFinalMessage]]]])](#bossberserk-seconds[-noengagemessage[-customboss[-customberserk[-customfinalmessage]]]]) | Start a &quot;berserk&quot; bar and optionally show an engage message.
+
+
+### Functions
+
+---
 ### boss:GetLocale ()
 
 Get the current localization strings.
