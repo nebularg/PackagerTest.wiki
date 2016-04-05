@@ -803,6 +803,16 @@ Send an addon sync to other players.
 
  - `...` :  the sync message/prefix followed by any other values you want to send
 
+**Usage:**
+
+````lua
+self:Sync("abilityPrefix", playerName)
+````
+
+````lua
+self:Sync("ability")
+````
+
 ---
 
 ### boss:AddSyncListener (sync[, throttle=5])
