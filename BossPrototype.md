@@ -2,20 +2,16 @@
 # Boss Prototype
 
 
-
 Core module functionality  | Description
 --- | ---
 [IsBossModule ()](#isbossmodule-) | Returns true
-
 Localization  | Description
 --- | ---
 [GetLocale ()](#getlocale-) | Get the current localization strings.
-
 Enable triggers  | Description
 --- | ---
 [RegisterEnableMob (...)](#registerenablemob-) | Register the module to enable on mob id.
 [RegisterEnableYell (...)](#registerenableyell-) | Register the module to enable on mob yell.
-
 Combat log related code  | Description
 --- | ---
 [Emote (func, ...)](#emote-func-) | Register a callback for CHAT_MSG_RAID_BOSS_EMOTE that matches text.
@@ -23,12 +19,10 @@ Combat log related code  | Description
 [Log (event, func, ...)](#log-event-func-) | Register a callback for a COMBAT_LOG_EVENT.
 [RemoveLog (event, ...)](#removelog-event-) | Remove a callback for a COMBAT_LOG_EVENT.
 [Death (func, ...)](#death-func-) | Register a callback for the UNIT_DIED event.
-
 Unit-specific event update management  | Description
 --- | ---
 [RegisterUnitEvent (event, func, ...)](#registerunitevent-event-func-) | Register a callback for a UNIT_* event for the specified units.
 [UnregisterUnitEvent (event, ...)](#unregisterunitevent-event-) | Unregister a callback for unit bound events.
-
 Engage / wipe checking + unit scanning  | Description
 --- | ---
 [StartWipeCheck ()](#startwipecheck-) | Start checking for a wipe.
@@ -40,7 +34,6 @@ Engage / wipe checking + unit scanning  | Description
 [CheckForEngage ()](#checkforengage-) | Start a repeating timer checking if your group is in combat with a boss.
 [CheckForWipe ()](#checkforwipe-) | Start a repeating timer checking if your group has left combat with a boss.
 [GetBossTarget (func, tankCheckExpiry, guid)](#getbosstarget-func-tankcheckexpiry-guid) | Register a callback to get the first non-tank target of a boss.
-
 Misc utility functions  | Description
 --- | ---
 [Difficulty ()](#difficulty-) | Get the current instance difficulty.
@@ -55,11 +48,9 @@ Misc utility functions  | Description
 [UnitName (unit)](#unitname-unit) | Get the full name of a unit.
 [Range (player[, otherPlayer="player"])](#range-player-otherplayerplayer) | Get the distance between two group members.
 [Solo ()](#solo-) | Check if you are alone in an instance.
-
 Group checking  | Description
 --- | ---
 [IterateGroup ()](#iterategroup-) | Iterate over your group.
-
 Role checking  | Description
 --- | ---
 [Melee ()](#melee-) | Check if your assigned role is TANK or MELEE.
@@ -69,7 +60,6 @@ Role checking  | Description
 [Damager ([unit="player"])](#damager-unitplayer) | Check if a unit has an assigned role of DAMAGER.
 [Dispeller (dispelType[, isOffensive[, key]])](#dispeller-dispeltype-isoffensive-key) | Check if you can dispel.
 [Interrupter ([guid])](#interrupter-guid) | Check if you can interrupt.
-
 Boss module APIs for messages, bars, icons, etc  | Description
 --- | ---
 [CheckOption (key, flag)](#checkoption-key-flag) | Check if an option has a flag set.
@@ -911,4 +901,4 @@ Start a &quot;berserk&quot; bar and show an engage message.
 ---
 
 
-Last Updated 2016-04-05 22:05:40
+Last Updated 2016-04-05 22:08:06
