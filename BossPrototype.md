@@ -6,6 +6,8 @@
 Core module functionality  | Description
 --- | ---
 [IsBossModule ()](#isbossmodule-) | Returns true
+[Sync (...)](#sync-) | Send an addon sync to other players.
+[AddSyncListener (sync[, throttle=5])](#addsynclistener-sync-throttle5) | Register for a sync message
 
 Localization  | Description
 --- | ---
@@ -91,8 +93,6 @@ Boss module APIs for messages, bars, icons, etc  | Description
 [SecondaryIcon (key[, player])](#secondaryicon-key-player) | Set the secondary (cross by default) raid target icon.
 [Say (key, msg[, directPrint])](#say-key-msg-directprint) | Send a message in SAY.
 [PlaySound (key, sound)](#playsound-key-sound) | Play a sound.
-[Sync (...)](#sync-) | Send an addon sync to other players.
-[AddSyncListener (sync[, throttle=5])](#addsynclistener-sync-throttle5) | Register for a sync message
 [Berserk (seconds[, noEngageMessage[, customBoss[, customBerserk[, customFinalMessage]]]])](#berserk-seconds-noengagemessage-customboss-customberserk-customfinalmessage) | Start a &quot;berserk&quot; bar and show an engage message.
 
 # Core module functionality
@@ -105,6 +105,38 @@ Returns true
 **Returns:**
 
  -  true
+
+---
+
+### Sync (...)
+
+Send an addon sync to other players.
+
+**Parameters:**
+
+ - `...`:  the sync message/prefix followed by any other values you want to send
+
+**Usage:**
+
+````lua
+self:Sync("abilityPrefix", playerName)
+````
+
+````lua
+self:Sync("ability")
+````
+
+---
+
+### AddSyncListener (sync[, throttle=5])
+
+Register for a sync message
+
+**Parameters:**
+
+ - `sync`: [string]  the sync message/prefix
+ - `throttle`: [number]  the time in seconds to throttle the sync
+(*default*: 5)
 
 ---
 
@@ -860,38 +892,6 @@ Play a sound.
 
 ---
 
-### Sync (...)
-
-Send an addon sync to other players.
-
-**Parameters:**
-
- - `...`:  the sync message/prefix followed by any other values you want to send
-
-**Usage:**
-
-````lua
-self:Sync("abilityPrefix", playerName)
-````
-
-````lua
-self:Sync("ability")
-````
-
----
-
-### AddSyncListener (sync[, throttle=5])
-
-Register for a sync message
-
-**Parameters:**
-
- - `sync`: [string]  the sync message/prefix
- - `throttle`: [number]  the time in seconds to throttle the sync
-(*default*: 5)
-
----
-
 ### Berserk (seconds[, noEngageMessage[, customBoss[, customBerserk[, customFinalMessage]]]])
 
 Start a &quot;berserk&quot; bar and show an engage message.
@@ -911,4 +911,4 @@ Start a &quot;berserk&quot; bar and show an engage message.
 ---
 
 
-Last Updated 2016-04-05 22:05:40
+Last Updated 2016-04-05 22:11:47
