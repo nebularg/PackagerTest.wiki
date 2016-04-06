@@ -9,19 +9,20 @@
 </thead>
 <tbody>
 	<tr>
-		<td nowrap="true"><a href="#isbossmodule-">IsBossModule ()</a></td>
+		<td><a href="#isbossmodule-">IsBossModule ()</a></td>
 		<td>Returns true</td>
 	</tr>
 	<tr>
-		<td nowrap="true"><a href="#sync-">Sync (...)</a></td>
+		<td><a href="#sync-">Sync (...)</a></td>
 		<td>Send an addon sync to other players.</td>
 	</tr>
 	<tr>
-		<td nowrap="true"><a href="#addsynclistener-sync-throttle5">AddSyncListener (sync[, throttle=5])</a></td>
+		<td><a href="#addsynclistener-sync-throttle5">AddSyncListener (sync[, throttle=5])</a></td>
 		<td>Register for a sync message</td>
 	</tr>
 </tbody>
 </table>
+
 <table width="100%">
 <thead>
 	<tr>
@@ -30,11 +31,12 @@
 </thead>
 <tbody>
 	<tr>
-		<td nowrap="true"><a href="#getlocale-">GetLocale ()</a></td>
+		<td><a href="#getlocale-">GetLocale ()</a></td>
 		<td>Get the current localization strings.</td>
 	</tr>
 </tbody>
 </table>
+
 <table width="100%">
 <thead>
 	<tr>
@@ -43,15 +45,16 @@
 </thead>
 <tbody>
 	<tr>
-		<td nowrap="true"><a href="#registerenablemob-">RegisterEnableMob (...)</a></td>
+		<td><a href="#registerenablemob-">RegisterEnableMob (...)</a></td>
 		<td>Register the module to enable on mob id.</td>
 	</tr>
 	<tr>
-		<td nowrap="true"><a href="#registerenableyell-">RegisterEnableYell (...)</a></td>
+		<td><a href="#registerenableyell-">RegisterEnableYell (...)</a></td>
 		<td>Register the module to enable on mob yell.</td>
 	</tr>
 </tbody>
 </table>
+
 <table width="100%">
 <thead>
 	<tr>
@@ -60,27 +63,28 @@
 </thead>
 <tbody>
 	<tr>
-		<td nowrap="true"><a href="#emote-func-">Emote (func, ...)</a></td>
+		<td><a href="#emote-func-">Emote (func, ...)</a></td>
 		<td>Register a callback for CHAT_MSG_RAID_BOSS_EMOTE that matches text.</td>
 	</tr>
 	<tr>
-		<td nowrap="true"><a href="#yell-func-">Yell (func, ...)</a></td>
+		<td><a href="#yell-func-">Yell (func, ...)</a></td>
 		<td>Register a callback for CHAT_MSG_MONSTER_YELL that matches text.</td>
 	</tr>
 	<tr>
-		<td nowrap="true"><a href="#log-event-func-">Log (event, func, ...)</a></td>
+		<td><a href="#log-event-func-">Log (event, func, ...)</a></td>
 		<td>Register a callback for a COMBAT_LOG_EVENT.</td>
 	</tr>
 	<tr>
-		<td nowrap="true"><a href="#removelog-event-">RemoveLog (event, ...)</a></td>
+		<td><a href="#removelog-event-">RemoveLog (event, ...)</a></td>
 		<td>Remove a callback for a COMBAT_LOG_EVENT.</td>
 	</tr>
 	<tr>
-		<td nowrap="true"><a href="#death-func-">Death (func, ...)</a></td>
+		<td><a href="#death-func-">Death (func, ...)</a></td>
 		<td>Register a callback for the UNIT_DIED event.</td>
 	</tr>
 </tbody>
 </table>
+
 <table width="100%">
 <thead>
 	<tr>
@@ -89,15 +93,16 @@
 </thead>
 <tbody>
 	<tr>
-		<td nowrap="true"><a href="#registerunitevent-event-func-">RegisterUnitEvent (event, func, ...)</a></td>
+		<td><a href="#registerunitevent-event-func-">RegisterUnitEvent (event, func, ...)</a></td>
 		<td>Register a callback for a UNIT_* event for the specified units.</td>
 	</tr>
 	<tr>
-		<td nowrap="true"><a href="#unregisterunitevent-event-">UnregisterUnitEvent (event, ...)</a></td>
+		<td><a href="#unregisterunitevent-event-">UnregisterUnitEvent (event, ...)</a></td>
 		<td>Unregister a callback for unit bound events.</td>
 	</tr>
 </tbody>
 </table>
+
 <table width="100%">
 <thead>
 	<tr>
@@ -106,43 +111,44 @@
 </thead>
 <tbody>
 	<tr>
-		<td nowrap="true"><a href="#startwipecheck-">StartWipeCheck ()</a></td>
+		<td><a href="#startwipecheck-">StartWipeCheck ()</a></td>
 		<td>Start checking for a wipe.</td>
 	</tr>
 	<tr>
-		<td nowrap="true"><a href="#stopwipecheck-">StopWipeCheck ()</a></td>
+		<td><a href="#stopwipecheck-">StopWipeCheck ()</a></td>
 		<td>Stop checking for a wipe.</td>
 	</tr>
 	<tr>
-		<td nowrap="true"><a href="#checkforencounterengage-noengage">CheckForEncounterEngage (noEngage)</a></td>
+		<td><a href="#checkforencounterengage-noengage">CheckForEncounterEngage (noEngage)</a></td>
 		<td>Update module engage status from querying boss units.</td>
 	</tr>
 	<tr>
-		<td nowrap="true"><a href="#checkbossstatus-">CheckBossStatus ()</a></td>
+		<td><a href="#checkbossstatus-">CheckBossStatus ()</a></td>
 		<td>Query boss units to update engage status.</td>
 	</tr>
 	<tr>
-		<td nowrap="true"><a href="#getunitidbyguid-id">GetUnitIdByGUID (id)</a></td>
+		<td><a href="#getunitidbyguid-id">GetUnitIdByGUID (id)</a></td>
 		<td>Check targets for a mob.</td>
 	</tr>
 	<tr>
-		<td nowrap="true"><a href="#getunittarget-func-tankcheckexpiry-guid">GetUnitTarget (func, tankCheckExpiry, guid)</a></td>
+		<td><a href="#getunittarget-func-tankcheckexpiry-guid">GetUnitTarget (func, tankCheckExpiry, guid)</a></td>
 		<td>Register a callback to get the first non-tank target of a mob.</td>
 	</tr>
 	<tr>
-		<td nowrap="true"><a href="#checkforengage-">CheckForEngage ()</a></td>
+		<td><a href="#checkforengage-">CheckForEngage ()</a></td>
 		<td>Start a repeating timer checking if your group is in combat with a boss.</td>
 	</tr>
 	<tr>
-		<td nowrap="true"><a href="#checkforwipe-">CheckForWipe ()</a></td>
+		<td><a href="#checkforwipe-">CheckForWipe ()</a></td>
 		<td>Start a repeating timer checking if your group has left combat with a boss.</td>
 	</tr>
 	<tr>
-		<td nowrap="true"><a href="#getbosstarget-func-tankcheckexpiry-guid">GetBossTarget (func, tankCheckExpiry, guid)</a></td>
+		<td><a href="#getbosstarget-func-tankcheckexpiry-guid">GetBossTarget (func, tankCheckExpiry, guid)</a></td>
 		<td>Register a callback to get the first non-tank target of a boss.</td>
 	</tr>
 </tbody>
 </table>
+
 <table width="100%">
 <thead>
 	<tr>
@@ -151,55 +157,56 @@
 </thead>
 <tbody>
 	<tr>
-		<td nowrap="true"><a href="#difficulty-">Difficulty ()</a></td>
+		<td><a href="#difficulty-">Difficulty ()</a></td>
 		<td>Get the current instance difficulty.</td>
 	</tr>
 	<tr>
-		<td nowrap="true"><a href="#lfr-">LFR ()</a></td>
+		<td><a href="#lfr-">LFR ()</a></td>
 		<td>Check if in a Looking for Raid instance.</td>
 	</tr>
 	<tr>
-		<td nowrap="true"><a href="#normal-">Normal ()</a></td>
+		<td><a href="#normal-">Normal ()</a></td>
 		<td>Check if in a Normal difficulty instance.</td>
 	</tr>
 	<tr>
-		<td nowrap="true"><a href="#easy-">Easy ()</a></td>
+		<td><a href="#easy-">Easy ()</a></td>
 		<td>Check if in a Looking for Raid or Normal difficulty instance.</td>
 	</tr>
 	<tr>
-		<td nowrap="true"><a href="#heroic-">Heroic ()</a></td>
+		<td><a href="#heroic-">Heroic ()</a></td>
 		<td>Check if in a Heroic difficulty instance.</td>
 	</tr>
 	<tr>
-		<td nowrap="true"><a href="#mythic-">Mythic ()</a></td>
+		<td><a href="#mythic-">Mythic ()</a></td>
 		<td>Check if in a Mythic difficulty instance.</td>
 	</tr>
 	<tr>
-		<td nowrap="true"><a href="#mobid-guid">MobId (guid)</a></td>
+		<td><a href="#mobid-guid">MobId (guid)</a></td>
 		<td>Get the mob id from a GUID.</td>
 	</tr>
 	<tr>
-		<td nowrap="true"><a href="#spellname-spellid">SpellName (spellId)</a></td>
+		<td><a href="#spellname-spellid">SpellName (spellId)</a></td>
 		<td>Get a localized spell name from a spell id.</td>
 	</tr>
 	<tr>
-		<td nowrap="true"><a href="#me-guid">Me (guid)</a></td>
+		<td><a href="#me-guid">Me (guid)</a></td>
 		<td>Check if a GUID is you.</td>
 	</tr>
 	<tr>
-		<td nowrap="true"><a href="#unitname-unit">UnitName (unit)</a></td>
+		<td><a href="#unitname-unit">UnitName (unit)</a></td>
 		<td>Get the full name of a unit.</td>
 	</tr>
 	<tr>
-		<td nowrap="true"><a href="#range-player-otherplayerplayer">Range (player[, otherPlayer="player"])</a></td>
+		<td><a href="#range-player-otherplayerplayer">Range (player[, otherPlayer="player"])</a></td>
 		<td>Get the distance between two group members.</td>
 	</tr>
 	<tr>
-		<td nowrap="true"><a href="#solo-">Solo ()</a></td>
+		<td><a href="#solo-">Solo ()</a></td>
 		<td>Check if you are alone in an instance.</td>
 	</tr>
 </tbody>
 </table>
+
 <table width="100%">
 <thead>
 	<tr>
@@ -208,11 +215,12 @@
 </thead>
 <tbody>
 	<tr>
-		<td nowrap="true"><a href="#iterategroup-">IterateGroup ()</a></td>
+		<td><a href="#iterategroup-">IterateGroup ()</a></td>
 		<td>Iterate over your group.</td>
 	</tr>
 </tbody>
 </table>
+
 <table width="100%">
 <thead>
 	<tr>
@@ -221,35 +229,36 @@
 </thead>
 <tbody>
 	<tr>
-		<td nowrap="true"><a href="#melee-">Melee ()</a></td>
+		<td><a href="#melee-">Melee ()</a></td>
 		<td>Check if your assigned role is TANK or MELEE.</td>
 	</tr>
 	<tr>
-		<td nowrap="true"><a href="#ranged-">Ranged ()</a></td>
+		<td><a href="#ranged-">Ranged ()</a></td>
 		<td>Check if your assigned role is HEALER or RANGED.</td>
 	</tr>
 	<tr>
-		<td nowrap="true"><a href="#tank-unitplayer">Tank ([unit="player"])</a></td>
+		<td><a href="#tank-unitplayer">Tank ([unit="player"])</a></td>
 		<td>Check if a unit is a MAINTANK or has an assigned role of TANK.</td>
 	</tr>
 	<tr>
-		<td nowrap="true"><a href="#healer-unitplayer">Healer ([unit="player"])</a></td>
+		<td><a href="#healer-unitplayer">Healer ([unit="player"])</a></td>
 		<td>Check if a unit has an assigned role of HEALER.</td>
 	</tr>
 	<tr>
-		<td nowrap="true"><a href="#damager-unitplayer">Damager ([unit="player"])</a></td>
+		<td><a href="#damager-unitplayer">Damager ([unit="player"])</a></td>
 		<td>Check if a unit has an assigned role of DAMAGER.</td>
 	</tr>
 	<tr>
-		<td nowrap="true"><a href="#dispeller-dispeltype-isoffensive-key">Dispeller (dispelType[, isOffensive[, key]])</a></td>
+		<td><a href="#dispeller-dispeltype-isoffensive-key">Dispeller (dispelType[, isOffensive[, key]])</a></td>
 		<td>Check if you can dispel.</td>
 	</tr>
 	<tr>
-		<td nowrap="true"><a href="#interrupter-guid">Interrupter ([guid])</a></td>
+		<td><a href="#interrupter-guid">Interrupter ([guid])</a></td>
 		<td>Check if you can interrupt.</td>
 	</tr>
 </tbody>
 </table>
+
 <table width="100%">
 <thead>
 	<tr>
@@ -258,87 +267,88 @@
 </thead>
 <tbody>
 	<tr>
-		<td nowrap="true"><a href="#checkoption-key-flag">CheckOption (key, flag)</a></td>
+		<td><a href="#checkoption-key-flag">CheckOption (key, flag)</a></td>
 		<td>Check if an option has a flag set.</td>
 	</tr>
 	<tr>
-		<td nowrap="true"><a href="#closealtpower-key">CloseAltPower ([key])</a></td>
+		<td><a href="#closealtpower-key">CloseAltPower ([key])</a></td>
 		<td>Close the &quot;Alternate Power&quot; display.</td>
 	</tr>
 	<tr>
-		<td nowrap="true"><a href="#closeproximity-key">CloseProximity ([key])</a></td>
+		<td><a href="#closeproximity-key">CloseProximity ([key])</a></td>
 		<td>Close the proximity display.</td>
 	</tr>
 	<tr>
-		<td nowrap="true"><a href="#delayedmessage-key-delay-color-text-icon-sound">DelayedMessage (key, delay, color[, text[, icon[, sound]]])</a></td>
+		<td><a href="#delayedmessage-key-delay-color-text-icon-sound">DelayedMessage (key, delay, color[, text[, icon[, sound]]])</a></td>
 		<td>Schedule a delayed message.</td>
 	</tr>
 	<tr>
-		<td nowrap="true"><a href="#message-key-color-sound-text-icon">Message (key, color[, sound[, text[, icon]]])</a></td>
+		<td><a href="#message-key-color-sound-text-icon">Message (key, color[, sound[, text[, icon]]])</a></td>
 		<td>Display a colored message.</td>
 	</tr>
 	<tr>
-		<td nowrap="true"><a href="#rangemessage-key-color-sound-text-icon">RangeMessage (key[, color[, sound[, text[, icon]]]])</a></td>
+		<td><a href="#rangemessage-key-color-sound-text-icon">RangeMessage (key[, color[, sound[, text[, icon]]]])</a></td>
 		<td>Display a range warning message.</td>
 	</tr>
 	<tr>
-		<td nowrap="true"><a href="#newtargetlist-">NewTargetList ()</a></td>
+		<td><a href="#newtargetlist-">NewTargetList ()</a></td>
 		<td>Get a table that colors player names based on class.</td>
 	</tr>
 	<tr>
-		<td nowrap="true"><a href="#colorname-player">ColorName (player)</a></td>
+		<td><a href="#colorname-player">ColorName (player)</a></td>
 		<td>Color a player name based on class.</td>
 	</tr>
 	<tr>
-		<td nowrap="true"><a href="#stackmessage-key-player-stack-color-sound-text-icon">StackMessage (key, player, stack, color[, sound[, text[, icon]]])</a></td>
+		<td><a href="#stackmessage-key-player-stack-color-sound-text-icon">StackMessage (key, player, stack, color[, sound[, text[, icon]]])</a></td>
 		<td>Display a buff/debuff stack warning message.</td>
 	</tr>
 	<tr>
-		<td nowrap="true"><a href="#targetmessage-key-player-color-sound-text-icon-alwaysplaysound">TargetMessage (key, player, color[, sound[, text[, icon[, alwaysPlaySound]]]])</a></td>
+		<td><a href="#targetmessage-key-player-color-sound-text-icon-alwaysplaysound">TargetMessage (key, player, color[, sound[, text[, icon[, alwaysPlaySound]]]])</a></td>
 		<td>Display a target message.</td>
 	</tr>
 	<tr>
-		<td nowrap="true"><a href="#cdbar-key-length-text-icon">CDBar (key, length[, text[, icon]])</a></td>
+		<td><a href="#cdbar-key-length-text-icon">CDBar (key, length[, text[, icon]])</a></td>
 		<td>Display a cooldown bar.</td>
 	</tr>
 	<tr>
-		<td nowrap="true"><a href="#targetbar-key-length-player-text-icon">TargetBar (key, length, player[, text[, icon]])</a></td>
+		<td><a href="#targetbar-key-length-player-text-icon">TargetBar (key, length, player[, text[, icon]])</a></td>
 		<td>Display a target bar.</td>
 	</tr>
 	<tr>
-		<td nowrap="true"><a href="#stopbar-text-player">StopBar (text[, player])</a></td>
+		<td><a href="#stopbar-text-player">StopBar (text[, player])</a></td>
 		<td>Stop a bar.</td>
 	</tr>
 	<tr>
-		<td nowrap="true"><a href="#pausebar-key-text">PauseBar (key[, text])</a></td>
+		<td><a href="#pausebar-key-text">PauseBar (key[, text])</a></td>
 		<td>Pause a bar.</td>
 	</tr>
 	<tr>
-		<td nowrap="true"><a href="#resumebar-key-text">ResumeBar (key[, text])</a></td>
+		<td><a href="#resumebar-key-text">ResumeBar (key[, text])</a></td>
 		<td>Resume a paused bar.</td>
 	</tr>
 	<tr>
-		<td nowrap="true"><a href="#bartimeleft-text">BarTimeLeft (text)</a></td>
+		<td><a href="#bartimeleft-text">BarTimeLeft (text)</a></td>
 		<td>Get the time left for a running bar.</td>
 	</tr>
 	<tr>
-		<td nowrap="true"><a href="#secondaryicon-key-player">SecondaryIcon (key[, player])</a></td>
+		<td><a href="#secondaryicon-key-player">SecondaryIcon (key[, player])</a></td>
 		<td>Set the secondary (cross by default) raid target icon.</td>
 	</tr>
 	<tr>
-		<td nowrap="true"><a href="#say-key-msg-directprint">Say (key, msg[, directPrint])</a></td>
+		<td><a href="#say-key-msg-directprint">Say (key, msg[, directPrint])</a></td>
 		<td>Send a message in SAY.</td>
 	</tr>
 	<tr>
-		<td nowrap="true"><a href="#playsound-key-sound">PlaySound (key, sound)</a></td>
+		<td><a href="#playsound-key-sound">PlaySound (key, sound)</a></td>
 		<td>Play a sound.</td>
 	</tr>
 	<tr>
-		<td nowrap="true"><a href="#berserk-seconds-noengagemessage-customboss-customberserk-customfinalmessage">Berserk (seconds[, noEngageMessage[, customBoss[, customBerserk[, customFinalMessage]]]])</a></td>
+		<td><a href="#berserk-seconds-noengagemessage-customboss-customberserk-customfinalmessage">Berserk (seconds[, noEngageMessage[, customBoss[, customBerserk[, customFinalMessage]]]])</a></td>
 		<td>Start a &quot;berserk&quot; bar and show an engage message.</td>
 	</tr>
 </tbody>
 </table>
+
 
 # Core module functionality
 
@@ -1156,4 +1166,4 @@ Start a &quot;berserk&quot; bar and show an engage message.
 ---
 
 
-Last Updated 2016-04-05 22:58:54
+Last Updated 2016-04-05 22:46:34
