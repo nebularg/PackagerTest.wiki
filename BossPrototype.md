@@ -1,99 +1,354 @@
 
 # Boss Prototype
 
+<table width="100%">
+<thead>
+	<tr>
+		<th colspan="2" align="left">Core module functionality </th>
+	</tr>
+</thead>
+<tbody>
+	<tr>
+		<td><a href="#isbossmodule-">IsBossModule ()</a></td>
+		<td>Returns true</td>
+	</tr>
+	<tr>
+		<td><a href="#sync-">Sync (...)</a></td>
+		<td>Send an addon sync to other players.</td>
+	</tr>
+	<tr>
+		<td><a href="#addsynclistener-sync-throttle5">AddSyncListener (sync[, throttle=5])</a></td>
+		<td>Register for a sync message</td>
+	</tr>
+</tbody>
+</table>
 
+<table width="100%">
+<thead>
+	<tr>
+		<th colspan="2" align="left">Localization </th>
+	</tr>
+</thead>
+<tbody>
+	<tr>
+		<td><a href="#getlocale-">GetLocale ()</a></td>
+		<td>Get the current localization strings.</td>
+	</tr>
+</tbody>
+</table>
 
-Core module functionality  | Description
---- | ---
-[IsBossModule ()](#isbossmodule-) | Returns true
-[Sync (...)](#sync-) | Send an addon sync to other players.
-[AddSyncListener (sync[, throttle=5])](#addsynclistener-sync-throttle5) | Register for a sync message
+<table width="100%">
+<thead>
+	<tr>
+		<th colspan="2" align="left">Enable triggers </th>
+	</tr>
+</thead>
+<tbody>
+	<tr>
+		<td><a href="#registerenablemob-">RegisterEnableMob (...)</a></td>
+		<td>Register the module to enable on mob id.</td>
+	</tr>
+	<tr>
+		<td><a href="#registerenableyell-">RegisterEnableYell (...)</a></td>
+		<td>Register the module to enable on mob yell.</td>
+	</tr>
+</tbody>
+</table>
 
-Localization  | Description
---- | ---
-[GetLocale ()](#getlocale-) | Get the current localization strings.
+<table width="100%">
+<thead>
+	<tr>
+		<th colspan="2" align="left">Combat log </th>
+	</tr>
+</thead>
+<tbody>
+	<tr>
+		<td><a href="#emote-func-">Emote (func, ...)</a></td>
+		<td>Register a callback for CHAT_MSG_RAID_BOSS_EMOTE that matches text.</td>
+	</tr>
+	<tr>
+		<td><a href="#yell-func-">Yell (func, ...)</a></td>
+		<td>Register a callback for CHAT_MSG_MONSTER_YELL that matches text.</td>
+	</tr>
+	<tr>
+		<td><a href="#log-event-func-">Log (event, func, ...)</a></td>
+		<td>Register a callback for a COMBAT_LOG_EVENT.</td>
+	</tr>
+	<tr>
+		<td><a href="#removelog-event-">RemoveLog (event, ...)</a></td>
+		<td>Remove a callback for a COMBAT_LOG_EVENT.</td>
+	</tr>
+	<tr>
+		<td><a href="#death-func-">Death (func, ...)</a></td>
+		<td>Register a callback for the UNIT_DIED event.</td>
+	</tr>
+</tbody>
+</table>
 
-Enable triggers  | Description
---- | ---
-[RegisterEnableMob (...)](#registerenablemob-) | Register the module to enable on mob id.
-[RegisterEnableYell (...)](#registerenableyell-) | Register the module to enable on mob yell.
+<table width="100%">
+<thead>
+	<tr>
+		<th colspan="2" align="left">Unit-specific event update management </th>
+	</tr>
+</thead>
+<tbody>
+	<tr>
+		<td><a href="#registerunitevent-event-func-">RegisterUnitEvent (event, func, ...)</a></td>
+		<td>Register a callback for a UNIT_* event for the specified units.</td>
+	</tr>
+	<tr>
+		<td><a href="#unregisterunitevent-event-">UnregisterUnitEvent (event, ...)</a></td>
+		<td>Unregister a callback for unit bound events.</td>
+	</tr>
+</tbody>
+</table>
 
-Combat log related code  | Description
---- | ---
-[Emote (func, ...)](#emote-func-) | Register a callback for CHAT_MSG_RAID_BOSS_EMOTE that matches text.
-[Yell (func, ...)](#yell-func-) | Register a callback for CHAT_MSG_MONSTER_YELL that matches text.
-[Log (event, func, ...)](#log-event-func-) | Register a callback for a COMBAT_LOG_EVENT.
-[RemoveLog (event, ...)](#removelog-event-) | Remove a callback for a COMBAT_LOG_EVENT.
-[Death (func, ...)](#death-func-) | Register a callback for the UNIT_DIED event.
+<table width="100%">
+<thead>
+	<tr>
+		<th colspan="2" align="left">Engage / wipe checking + unit scanning </th>
+	</tr>
+</thead>
+<tbody>
+	<tr>
+		<td><a href="#startwipecheck-">StartWipeCheck ()</a></td>
+		<td>Start checking for a wipe.</td>
+	</tr>
+	<tr>
+		<td><a href="#stopwipecheck-">StopWipeCheck ()</a></td>
+		<td>Stop checking for a wipe.</td>
+	</tr>
+	<tr>
+		<td><a href="#checkforencounterengage-noengage">CheckForEncounterEngage (noEngage)</a></td>
+		<td>Update module engage status from querying boss units.</td>
+	</tr>
+	<tr>
+		<td><a href="#checkbossstatus-">CheckBossStatus ()</a></td>
+		<td>Query boss units to update engage status.</td>
+	</tr>
+	<tr>
+		<td><a href="#getunitidbyguid-id">GetUnitIdByGUID (id)</a></td>
+		<td>Check targets for a mob.</td>
+	</tr>
+	<tr>
+		<td><a href="#getunittarget-func-tankcheckexpiry-guid">GetUnitTarget (func, tankCheckExpiry, guid)</a></td>
+		<td>Register a callback to get the first non-tank target of a mob.</td>
+	</tr>
+	<tr>
+		<td><a href="#checkforengage-">CheckForEngage ()</a></td>
+		<td>Start a repeating timer checking if your group is in combat with a boss.</td>
+	</tr>
+	<tr>
+		<td><a href="#checkforwipe-">CheckForWipe ()</a></td>
+		<td>Start a repeating timer checking if your group has left combat with a boss.</td>
+	</tr>
+	<tr>
+		<td><a href="#getbosstarget-func-tankcheckexpiry-guid">GetBossTarget (func, tankCheckExpiry, guid)</a></td>
+		<td>Register a callback to get the first non-tank target of a boss.</td>
+	</tr>
+</tbody>
+</table>
 
-Unit-specific event update management  | Description
---- | ---
-[RegisterUnitEvent (event, func, ...)](#registerunitevent-event-func-) | Register a callback for a UNIT_* event for the specified units.
-[UnregisterUnitEvent (event, ...)](#unregisterunitevent-event-) | Unregister a callback for unit bound events.
+<table width="100%">
+<thead>
+	<tr>
+		<th colspan="2" align="left">Misc utility functions </th>
+	</tr>
+</thead>
+<tbody>
+	<tr>
+		<td><a href="#difficulty-">Difficulty ()</a></td>
+		<td>Get the current instance difficulty.</td>
+	</tr>
+	<tr>
+		<td><a href="#lfr-">LFR ()</a></td>
+		<td>Check if in a Looking for Raid instance.</td>
+	</tr>
+	<tr>
+		<td><a href="#normal-">Normal ()</a></td>
+		<td>Check if in a Normal difficulty instance.</td>
+	</tr>
+	<tr>
+		<td><a href="#easy-">Easy ()</a></td>
+		<td>Check if in a Looking for Raid or Normal difficulty instance.</td>
+	</tr>
+	<tr>
+		<td><a href="#heroic-">Heroic ()</a></td>
+		<td>Check if in a Heroic difficulty instance.</td>
+	</tr>
+	<tr>
+		<td><a href="#mythic-">Mythic ()</a></td>
+		<td>Check if in a Mythic difficulty instance.</td>
+	</tr>
+	<tr>
+		<td><a href="#mobid-guid">MobId (guid)</a></td>
+		<td>Get the mob id from a GUID.</td>
+	</tr>
+	<tr>
+		<td><a href="#spellname-spellid">SpellName (spellId)</a></td>
+		<td>Get a localized spell name from a spell id.</td>
+	</tr>
+	<tr>
+		<td><a href="#me-guid">Me (guid)</a></td>
+		<td>Check if a GUID is you.</td>
+	</tr>
+	<tr>
+		<td><a href="#unitname-unit">UnitName (unit)</a></td>
+		<td>Get the full name of a unit.</td>
+	</tr>
+	<tr>
+		<td><a href="#range-player-otherplayerplayer">Range (player[, otherPlayer="player"])</a></td>
+		<td>Get the distance between two group members.</td>
+	</tr>
+	<tr>
+		<td><a href="#solo-">Solo ()</a></td>
+		<td>Check if you are alone in an instance.</td>
+	</tr>
+</tbody>
+</table>
 
-Engage / wipe checking + unit scanning  | Description
---- | ---
-[StartWipeCheck ()](#startwipecheck-) | Start checking for a wipe.
-[StopWipeCheck ()](#stopwipecheck-) | Stop checking for a wipe.
-[CheckForEncounterEngage (noEngage)](#checkforencounterengage-noengage) | Update module engage status from querying boss units.
-[CheckBossStatus ()](#checkbossstatus-) | Query boss units to update engage status.
-[GetUnitIdByGUID (id)](#getunitidbyguid-id) | Check targets for a mob.
-[GetUnitTarget (func, tankCheckExpiry, guid)](#getunittarget-func-tankcheckexpiry-guid) | Register a callback to get the first non-tank target of a mob.
-[CheckForEngage ()](#checkforengage-) | Start a repeating timer checking if your group is in combat with a boss.
-[CheckForWipe ()](#checkforwipe-) | Start a repeating timer checking if your group has left combat with a boss.
-[GetBossTarget (func, tankCheckExpiry, guid)](#getbosstarget-func-tankcheckexpiry-guid) | Register a callback to get the first non-tank target of a boss.
+<table width="100%">
+<thead>
+	<tr>
+		<th colspan="2" align="left">Group checking </th>
+	</tr>
+</thead>
+<tbody>
+	<tr>
+		<td><a href="#iterategroup-">IterateGroup ()</a></td>
+		<td>Iterate over your group.</td>
+	</tr>
+</tbody>
+</table>
 
-Misc utility functions  | Description
---- | ---
-[Difficulty ()](#difficulty-) | Get the current instance difficulty.
-[LFR ()](#lfr-) | Check if in a Looking for Raid instance.
-[Normal ()](#normal-) | Check if in a Normal difficulty instance.
-[Easy ()](#easy-) | Check if in a Looking for Raid or Normal difficulty instance.
-[Heroic ()](#heroic-) | Check if in a Heroic difficulty instance.
-[Mythic ()](#mythic-) | Check if in a Mythic difficulty instance.
-[MobId (guid)](#mobid-guid) | Get the mob id from a GUID.
-[SpellName (spellId)](#spellname-spellid) | Get a localized spell name from a spell id.
-[Me (guid)](#me-guid) | Check if a GUID is you.
-[UnitName (unit)](#unitname-unit) | Get the full name of a unit.
-[Range (player[, otherPlayer="player"])](#range-player-otherplayerplayer) | Get the distance between two group members.
-[Solo ()](#solo-) | Check if you are alone in an instance.
+<table width="100%">
+<thead>
+	<tr>
+		<th colspan="2" align="left">Role checking </th>
+	</tr>
+</thead>
+<tbody>
+	<tr>
+		<td><a href="#melee-">Melee ()</a></td>
+		<td>Check if your assigned role is TANK or MELEE.</td>
+	</tr>
+	<tr>
+		<td><a href="#ranged-">Ranged ()</a></td>
+		<td>Check if your assigned role is HEALER or RANGED.</td>
+	</tr>
+	<tr>
+		<td><a href="#tank-unitplayer">Tank ([unit="player"])</a></td>
+		<td>Check if a unit is a MAINTANK or has an assigned role of TANK.</td>
+	</tr>
+	<tr>
+		<td><a href="#healer-unitplayer">Healer ([unit="player"])</a></td>
+		<td>Check if a unit has an assigned role of HEALER.</td>
+	</tr>
+	<tr>
+		<td><a href="#damager-unitplayer">Damager ([unit="player"])</a></td>
+		<td>Check if a unit has an assigned role of DAMAGER.</td>
+	</tr>
+	<tr>
+		<td><a href="#dispeller-dispeltype-isoffensive-key">Dispeller (dispelType[, isOffensive[, key]])</a></td>
+		<td>Check if you can dispel.</td>
+	</tr>
+	<tr>
+		<td><a href="#interrupter-guid">Interrupter ([guid])</a></td>
+		<td>Check if you can interrupt.</td>
+	</tr>
+</tbody>
+</table>
 
-Group checking  | Description
---- | ---
-[IterateGroup ()](#iterategroup-) | Iterate over your group.
+<table width="100%">
+<thead>
+	<tr>
+		<th colspan="2" align="left">Boss module APIs for messages, bars, icons, etc </th>
+	</tr>
+</thead>
+<tbody>
+	<tr>
+		<td><a href="#checkoption-key-flag">CheckOption (key, flag)</a></td>
+		<td>Check if an option has a flag set.</td>
+	</tr>
+	<tr>
+		<td><a href="#closealtpower-key">CloseAltPower ([key])</a></td>
+		<td>Close the &quot;Alternate Power&quot; display.</td>
+	</tr>
+	<tr>
+		<td><a href="#closeproximity-key">CloseProximity ([key])</a></td>
+		<td>Close the proximity display.</td>
+	</tr>
+	<tr>
+		<td><a href="#delayedmessage-key-delay-color-text-icon-sound">DelayedMessage (key, delay, color[, text[, icon[, sound]]])</a></td>
+		<td>Schedule a delayed message.</td>
+	</tr>
+	<tr>
+		<td><a href="#message-key-color-sound-text-icon">Message (key, color[, sound[, text[, icon]]])</a></td>
+		<td>Display a colored message.</td>
+	</tr>
+	<tr>
+		<td><a href="#rangemessage-key-color-sound-text-icon">RangeMessage (key[, color[, sound[, text[, icon]]]])</a></td>
+		<td>Display a range warning message.</td>
+	</tr>
+	<tr>
+		<td><a href="#newtargetlist-">NewTargetList ()</a></td>
+		<td>Get a table that colors player names based on class.</td>
+	</tr>
+	<tr>
+		<td><a href="#colorname-player">ColorName (player)</a></td>
+		<td>Color a player name based on class.</td>
+	</tr>
+	<tr>
+		<td><a href="#stackmessage-key-player-stack-color-sound-text-icon">StackMessage (key, player, stack, color[, sound[, text[, icon]]])</a></td>
+		<td>Display a buff/debuff stack warning message.</td>
+	</tr>
+	<tr>
+		<td><a href="#targetmessage-key-player-color-sound-text-icon-alwaysplaysound">TargetMessage (key, player, color[, sound[, text[, icon[, alwaysPlaySound]]]])</a></td>
+		<td>Display a target message.</td>
+	</tr>
+	<tr>
+		<td><a href="#cdbar-key-length-text-icon">CDBar (key, length[, text[, icon]])</a></td>
+		<td>Display a cooldown bar.</td>
+	</tr>
+	<tr>
+		<td><a href="#targetbar-key-length-player-text-icon">TargetBar (key, length, player[, text[, icon]])</a></td>
+		<td>Display a target bar.</td>
+	</tr>
+	<tr>
+		<td><a href="#stopbar-text-player">StopBar (text[, player])</a></td>
+		<td>Stop a bar.</td>
+	</tr>
+	<tr>
+		<td><a href="#pausebar-key-text">PauseBar (key[, text])</a></td>
+		<td>Pause a bar.</td>
+	</tr>
+	<tr>
+		<td><a href="#resumebar-key-text">ResumeBar (key[, text])</a></td>
+		<td>Resume a paused bar.</td>
+	</tr>
+	<tr>
+		<td><a href="#bartimeleft-text">BarTimeLeft (text)</a></td>
+		<td>Get the time left for a running bar.</td>
+	</tr>
+	<tr>
+		<td><a href="#secondaryicon-key-player">SecondaryIcon (key[, player])</a></td>
+		<td>Set the secondary (cross by default) raid target icon.</td>
+	</tr>
+	<tr>
+		<td><a href="#say-key-msg-directprint">Say (key, msg[, directPrint])</a></td>
+		<td>Send a message in SAY.</td>
+	</tr>
+	<tr>
+		<td><a href="#playsound-key-sound">PlaySound (key, sound)</a></td>
+		<td>Play a sound.</td>
+	</tr>
+	<tr>
+		<td><a href="#berserk-seconds-noengagemessage-customboss-customberserk-customfinalmessage">Berserk (seconds[, noEngageMessage[, customBoss[, customBerserk[, customFinalMessage]]]])</a></td>
+		<td>Start a &quot;berserk&quot; bar and show an engage message.</td>
+	</tr>
+</tbody>
+</table>
 
-Role checking  | Description
---- | ---
-[Melee ()](#melee-) | Check if your assigned role is TANK or MELEE.
-[Ranged ()](#ranged-) | Check if your assigned role is HEALER or RANGED.
-[Tank ([unit="player"])](#tank-unitplayer) | Check if a unit is a MAINTANK or has an assigned role of TANK.
-[Healer ([unit="player"])](#healer-unitplayer) | Check if a unit has an assigned role of HEALER.
-[Damager ([unit="player"])](#damager-unitplayer) | Check if a unit has an assigned role of DAMAGER.
-[Dispeller (dispelType[, isOffensive[, key]])](#dispeller-dispeltype-isoffensive-key) | Check if you can dispel.
-[Interrupter ([guid])](#interrupter-guid) | Check if you can interrupt.
-
-Boss module APIs for messages, bars, icons, etc  | Description
---- | ---
-[CheckOption (key, flag)](#checkoption-key-flag) | Check if an option has a flag set.
-[CloseAltPower ([key])](#closealtpower-key) | Close the &quot;Alternate Power&quot; display.
-[CloseProximity ([key])](#closeproximity-key) | Close the proximity display.
-[DelayedMessage (key, delay, color[, text[, icon[, sound]]])](#delayedmessage-key-delay-color-text-icon-sound) | Schedule a delayed message.
-[Message (key, color[, sound[, text[, icon]]])](#message-key-color-sound-text-icon) | Display a colored message.
-[RangeMessage (key[, color[, sound[, text[, icon]]]])](#rangemessage-key-color-sound-text-icon) | Display a range warning message.
-[NewTargetList ()](#newtargetlist-) | Get a table that colors player names based on class.
-[ColorName (player)](#colorname-player) | Color a player name based on class.
-[StackMessage (key, player, stack, color[, sound[, text[, icon]]])](#stackmessage-key-player-stack-color-sound-text-icon) | Display a buff/debuff stack warning message.
-[TargetMessage (key, player, color[, sound[, text[, icon[, alwaysPlaySound]]]])](#targetmessage-key-player-color-sound-text-icon-alwaysplaysound) | Display a target message.
-[CDBar (key, length[, text[, icon]])](#cdbar-key-length-text-icon) | Display a cooldown bar.
-[TargetBar (key, length, player[, text[, icon]])](#targetbar-key-length-player-text-icon) | Display a target bar.
-[StopBar (text[, player])](#stopbar-text-player) | Stop a bar.
-[PauseBar (key[, text])](#pausebar-key-text) | Pause a bar.
-[ResumeBar (key[, text])](#resumebar-key-text) | Resume a paused bar.
-[BarTimeLeft (text)](#bartimeleft-text) | Get the time left for a running bar.
-[SecondaryIcon (key[, player])](#secondaryicon-key-player) | Set the secondary (cross by default) raid target icon.
-[Say (key, msg[, directPrint])](#say-key-msg-directprint) | Send a message in SAY.
-[PlaySound (key, sound)](#playsound-key-sound) | Play a sound.
-[Berserk (seconds[, noEngageMessage[, customBoss[, customBerserk[, customFinalMessage]]]])](#berserk-seconds-noengagemessage-customboss-customberserk-customfinalmessage) | Start a &quot;berserk&quot; bar and show an engage message.
 
 # Core module functionality
 
@@ -175,7 +430,7 @@ Register the module to enable on mob yell.
 
 ---
 
-# Combat log related code
+# Combat log
 
 ### Emote (func, ...)
 
@@ -911,4 +1166,4 @@ Start a &quot;berserk&quot; bar and show an engage message.
 ---
 
 
-Last Updated 2016-04-05 22:11:47
+Last Updated 2016-04-05 22:46:34
