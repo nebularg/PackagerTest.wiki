@@ -229,11 +229,17 @@ Boss Prototype
 
 <table width="100%">
 <tr>
-	<th colspan="2" align="left">Boss module APIs for messages, bars, icons, etc</th>
+	<th colspan="2" align="left">Option flag check</th>
 </tr>
 <tr>
 	<td><a href="#checkoption-key-flag">CheckOption (key, flag)</a></td>
 	<td>Check if an option has a flag set.</td>
+</tr>
+</table>
+
+<table width="100%">
+<tr>
+	<th colspan="2" align="left">AltPower</th>
 </tr>
 <tr>
 	<td><a href="#openaltpower-key-title-sorting-sync">OpenAltPower (key, title[, sorting[, sync]])</a></td>
@@ -243,6 +249,12 @@ Boss Prototype
 	<td><a href="#closealtpower-key">CloseAltPower ([key])</a></td>
 	<td>Close the "Alternate Power" display.</td>
 </tr>
+</table>
+
+<table width="100%">
+<tr>
+	<th colspan="2" align="left">Proximity</th>
+</tr>
 <tr>
 	<td><a href="#openproximity-key-range-player-isreverse">OpenProximity (key, range[, player[, isReverse]])</a></td>
 	<td>Open the proximity display.</td>
@@ -250,6 +262,12 @@ Boss Prototype
 <tr>
 	<td><a href="#closeproximity-key">CloseProximity ([key])</a></td>
 	<td>Close the proximity display.</td>
+</tr>
+</table>
+
+<table width="100%">
+<tr>
+	<th colspan="2" align="left">Messages</th>
 </tr>
 <tr>
 	<td><a href="#canceldelayedmessage-text">CancelDelayedMessage (text)</a></td>
@@ -283,6 +301,12 @@ Boss Prototype
 	<td><a href="#targetmessage-key-player-color-sound-text-icon-alwaysplaysound">TargetMessage (key, player, color[, sound[, text[, icon[, alwaysPlaySound]]]])</a></td>
 	<td>Display a target message.</td>
 </tr>
+</table>
+
+<table width="100%">
+<tr>
+	<th colspan="2" align="left">Bars</th>
+</tr>
 <tr>
 	<td><a href="#bar-key-length-text-icon">Bar (key, length[, text[, icon]])</a></td>
 	<td>Display a bar.</td>
@@ -311,6 +335,12 @@ Boss Prototype
 	<td><a href="#bartimeleft-text">BarTimeLeft (text)</a></td>
 	<td>Get the time left for a running bar.</td>
 </tr>
+</table>
+
+<table width="100%">
+<tr>
+	<th colspan="2" align="left">Icon setting</th>
+</tr>
 <tr>
 	<td><a href="#primaryicon-key-player">PrimaryIcon (key[, player])</a></td>
 	<td>Set the primary (skull by default) raid target icon.</td>
@@ -318,6 +348,12 @@ Boss Prototype
 <tr>
 	<td><a href="#secondaryicon-key-player">SecondaryIcon (key[, player])</a></td>
 	<td>Set the secondary (cross by default) raid target icon.</td>
+</tr>
+</table>
+
+<table width="100%">
+<tr>
+	<th colspan="2" align="left">Misc notifications</th>
 </tr>
 <tr>
 	<td><a href="#flash-key-icon">Flash (key[, icon])</a></td>
@@ -863,7 +899,7 @@ Check if you can interrupt.
 
 ---
 
-# Boss module APIs for messages, bars, icons, etc
+# Option flag check
 
 ### CheckOption (key, flag)
 
@@ -875,6 +911,8 @@ Check if an option has a flag set.
  - `flag`:  the option flag
 
 ---
+
+# AltPower
 
 ### OpenAltPower (key, title[, sorting[, sync]])
 
@@ -902,6 +940,8 @@ Close the &quot;Alternate Power&quot; display.
 
 ---
 
+# Proximity
+
 ### OpenProximity (key, range[, player[, isReverse]])
 
 Open the proximity display.
@@ -927,6 +967,8 @@ Close the proximity display.
 (_optional_)
 
 ---
+
+# Messages
 
 ### CancelDelayedMessage (text)
 
@@ -1057,6 +1099,8 @@ Display a target message.
 
 ---
 
+# Bars
+
 ### Bar (key, length[, text[, icon]])
 
 Display a bar.
@@ -1154,6 +1198,8 @@ Get the time left for a running bar.
 
 ---
 
+# Icon setting
+
 ### PrimaryIcon (key[, player])
 
 Set the primary (skull by default) raid target icon.
@@ -1177,6 +1223,8 @@ Set the secondary (cross by default) raid target icon.
 (_optional_)
 
 ---
+
+# Misc notifications
 
 ### Flash (key[, icon])
 
@@ -1233,4 +1281,4 @@ Start a &quot;berserk&quot; bar and show an engage message.
 ---
 
 
-Last Updated 2016-04-16 17:44:08
+Last Updated 2016-04-16 17:50:48
