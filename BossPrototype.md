@@ -11,7 +11,7 @@ Boss Prototype
 </tr>
 <tr>
 	<td><a href="#isbossmodule-">IsBossModule ()</a></td>
-	<td>Returns true</td>
+	<td>Module type check.</td>
 </tr>
 <tr>
 	<td><a href="#sync-">Sync (...)</a></td>
@@ -378,7 +378,8 @@ Boss Prototype
 
 ### IsBossModule ()
 
-Returns true
+Module type check.
+ A module is either from BossPrototype or PluginPrototype.
 
 
 **Returns:**
@@ -1281,4 +1282,4 @@ Start a &quot;berserk&quot; bar and show an engage message.
 ---
 
 
-Last Updated 2016-04-16 17:56:05
+Last Updated 2016-04-16 17:58:19
