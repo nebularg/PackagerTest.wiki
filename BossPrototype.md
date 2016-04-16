@@ -353,7 +353,7 @@ Boss Prototype
 
 <table width="100%">
 <tr>
-	<th colspan="2" align="left">Misc notifications</th>
+	<th colspan="2" align="left">Misc</th>
 </tr>
 <tr>
 	<td><a href="#flash-key-icon">Flash (key[, icon])</a></td>
@@ -1224,7 +1224,7 @@ Set the secondary (cross by default) raid target icon.
 
 ---
 
-# Misc notifications
+# Misc
 
 ### Flash (key[, icon])
 
@@ -1281,4 +1281,4 @@ Start a &quot;berserk&quot; bar and show an engage message.
 ---
 
 
-Last Updated 2016-04-16 17:50:48
+Last Updated 2016-04-16 17:56:05
