@@ -339,7 +339,7 @@ Boss Prototype
 
 <table width="100%">
 <tr>
-	<th colspan="2" align="left">Icon setting</th>
+	<th colspan="2" align="left">Icons</th>
 </tr>
 <tr>
 	<td><a href="#primaryicon-key-player">PrimaryIcon (key[, player])</a></td>
@@ -1198,7 +1198,7 @@ Get the time left for a running bar.
 
 ---
 
-# Icon setting
+# Icons
 
 ### PrimaryIcon (key[, player])
 
