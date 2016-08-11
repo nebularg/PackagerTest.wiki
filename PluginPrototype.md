@@ -10,7 +10,7 @@
 <tbody>
 	<tr>
 		<td><a href="#isbossmodule-">IsBossModule ()</a></td>
-		<td>Returns nil</td>
+		<td>Module type check.</td>
 	</tr>
 	<tr>
 		<td><a href="#unitname-unit-trimserver">UnitName (unit[, trimServer])</a></td>
@@ -35,7 +35,7 @@
 
 ### IsBossModule ()
 
-Returns nil
+Module type check. A module is either from BossPrototype or PluginPrototype.
 
 
 **Returns:**
